@@ -1,0 +1,73 @@
+license_plate,owner_name,phone,vehicle_type,vehicle_model,vehicle_color,city,state,registration_date,insurance_valid,status
+GJ01AB1234,Mehul Patel,9876543210,Car,Maruti Suzuki Swift,White,Ahmedabad,Gujarat,2021-03-15,Yes,Active
+GJ01CD5678,Jignesh Shah,9876543211,Car,Hyundai i20,Silver,Ahmedabad,Gujarat,2022-06-20,Yes,Active
+GJ01EF9012,Hetal Desai,9876543212,Car,Tata Nexon,Blue,Ahmedabad,Gujarat,2023-01-10,Yes,Active
+GJ01GH3456,Bhavna Trivedi,9876543213,Car,Honda City,Grey,Ahmedabad,Gujarat,2020-08-22,No,Active
+GJ01JK7890,Ketan Joshi,9876543214,SUV,Mahindra XUV700,Black,Ahmedabad,Gujarat,2023-07-05,Yes,Active
+GJ01LM2345,Darshana Mehta,9876543215,Car,Maruti Suzuki Baleno,Red,Ahmedabad,Gujarat,2022-11-18,Yes,Active
+GJ01NP6789,Ashish Raval,9876543216,Motorcycle,Honda Activa 6G,Blue,Ahmedabad,Gujarat,2021-04-30,Yes,Active
+GJ01QR1234,Neha Bhatt,9876543217,Car,Kia Seltos,White,Ahmedabad,Gujarat,2023-09-12,Yes,Active
+GJ01ST5678,Yash Pandya,9876543218,Motorcycle,Royal Enfield Classic 350,Black,Ahmedabad,Gujarat,2022-02-28,Yes,Active
+GJ01UV9012,Priti Amin,9876543219,Car,Toyota Innova Crysta,Silver,Ahmedabad,Gujarat,2020-12-05,No,Expired
+GJ02AB3456,Ramesh Chaudhary,9876543220,Car,Maruti Suzuki Ertiga,White,Mehsana,Gujarat,2021-05-15,Yes,Active
+GJ02CD7890,Kavita Thakor,9876543221,Car,Hyundai Venue,Orange,Mehsana,Gujarat,2023-03-20,Yes,Active
+GJ02EF1234,Sunil Rabari,9876543222,Motorcycle,Bajaj Pulsar NS200,Red,Mehsana,Gujarat,2022-07-10,Yes,Active
+GJ03AB5678,Viral Kothari,9876543223,Car,Tata Harrier,White,Rajkot,Gujarat,2023-04-18,Yes,Active
+GJ03CD9012,Dipika Jadeja,9876543224,Car,Maruti Suzuki Dzire,Silver,Rajkot,Gujarat,2021-09-25,Yes,Active
+GJ03EF3456,Hitesh Gohil,9876543225,SUV,Hyundai Creta,Blue,Rajkot,Gujarat,2022-01-14,Yes,Active
+GJ03GH7890,Sneha Parmar,9876543226,Car,Honda Amaze,Grey,Rajkot,Gujarat,2020-06-30,No,Active
+GJ03JK1234,Nilesh Vora,9876543227,Motorcycle,TVS Apache RTR 200,Black,Rajkot,Gujarat,2023-08-05,Yes,Active
+GJ04AB5678,Jayesh Solanki,9876543228,Car,Maruti Suzuki Brezza,Green,Bhavnagar,Gujarat,2022-05-22,Yes,Active
+GJ04CD9012,Rupa Gajjar,9876543229,Car,Tata Altroz,Red,Bhavnagar,Gujarat,2021-11-08,Yes,Active
+GJ05AB1234,Vikram Patel,9876543230,Car,Hyundai Verna,White,Surat,Gujarat,2023-02-15,Yes,Active
+GJ05CD5678,Manisha Naik,9876543231,Car,Kia Sonet,Silver,Surat,Gujarat,2022-08-20,Yes,Active
+GJ05EF9012,Prakash Desai,9876543232,SUV,Tata Safari,Black,Surat,Gujarat,2021-04-10,Yes,Active
+GJ05GH3456,Arti Kapadia,9876543233,Motorcycle,Honda Shine,Blue,Surat,Gujarat,2023-06-28,Yes,Active
+GJ05JK7890,Chirag Modi,9876543234,Car,Maruti Suzuki Alto K10,White,Surat,Gujarat,2020-01-15,No,Expired
+GJ06AB2345,Rajan Shukla,9876543235,Car,Toyota Fortuner,White,Vadodara,Gujarat,2023-05-10,Yes,Active
+GJ06CD6789,Parul Bhatt,9876543236,Car,Hyundai Grand i10 Nios,Red,Vadodara,Gujarat,2022-09-18,Yes,Active
+GJ06EF1234,Dinesh Makwana,9876543237,SUV,MG Hector,Silver,Vadodara,Gujarat,2021-07-25,Yes,Active
+GJ06GH5678,Komal Soni,9876543238,Car,Tata Punch,Orange,Vadodara,Gujarat,2023-10-05,Yes,Active
+GJ06JK9012,Sandip Rana,9876543239,Motorcycle,Bajaj Dominar 400,Black,Vadodara,Gujarat,2022-03-14,Yes,Active
+GJ08AB3456,Mahesh Barad,9876543240,Car,Maruti Suzuki Wagon R,White,Junagadh,Gujarat,2021-06-20,Yes,Active
+GJ08CD7890,Pallavi Chudasama,9876543241,Car,Hyundai Aura,Silver,Junagadh,Gujarat,2022-12-08,Yes,Active
+GJ09AB1234,Kishore Sodha,9876543242,SUV,Mahindra Scorpio N,Black,Bhuj,Gujarat,2023-01-25,Yes,Active
+GJ09CD5678,Bina Mutva,9876543243,Car,Tata Tiago,Blue,Bhuj,Gujarat,2020-09-10,No,Active
+GJ10AB9012,Harshad Doshi,9876543244,Car,Maruti Suzuki Ciaz,Grey,Jamnagar,Gujarat,2022-04-15,Yes,Active
+GJ10CD3456,Nandini Thakkar,9876543245,Car,Honda WR-V,White,Jamnagar,Gujarat,2021-10-30,Yes,Active
+GJ11AB7890,Alpesh Rathod,9876543246,Car,Kia Carens,Silver,Gandhinagar,Gujarat,2023-03-12,Yes,Active
+GJ11CD1234,Meera Dave,9876543247,SUV,Hyundai Tucson,Black,Gandhinagar,Gujarat,2022-07-28,Yes,Active
+GJ11EF5678,Tushar Vaghela,9876543248,Car,Tata Tigor EV,White,Gandhinagar,Gujarat,2023-11-05,Yes,Active
+GJ11GH9012,Reema Panchal,9876543249,Motorcycle,Ola S1 Pro,Green,Gandhinagar,Gujarat,2023-08-18,Yes,Active
+GJ14AB3456,Paresh Chauhan,9876543250,Car,Maruti Suzuki XL6,White,Anand,Gujarat,2022-02-10,Yes,Active
+GJ14CD7890,Swati Prajapati,9876543251,Car,Hyundai Alcazar,Blue,Anand,Gujarat,2021-08-25,Yes,Active
+GJ15AB1234,Gopal Vasava,9876543252,Car,Tata Nexon EV,Red,Bharuch,Gujarat,2023-04-05,Yes,Active
+GJ15CD5678,Heena Tadvi,9876543253,Motorcycle,TVS Jupiter,Grey,Bharuch,Gujarat,2022-10-20,Yes,Active
+GJ16AB9012,Rohit Patel,9876543254,Car,Maruti Suzuki Fronx,Silver,Valsad,Gujarat,2023-06-15,Yes,Active
+GJ16CD3456,Janvi Desai,9876543255,Car,Toyota Glanza,White,Valsad,Gujarat,2022-01-28,Yes,Active
+GJ18AB7890,Kamlesh Bharwad,9876543256,Car,Hyundai Exter,Orange,Surendranagar,Gujarat,2023-09-10,Yes,Active
+GJ18CD1234,Gita Jadav,9876543257,Motorcycle,Hero Splendor Plus,Black,Surendranagar,Gujarat,2020-05-15,No,Active
+GJ23AB5678,Rajesh Kumar,9876543258,Car,Maruti Suzuki Swift,White,Ahmedabad,Gujarat,2021-05-15,Yes,Active
+GJ23CB8142,Rajesh Kumar,9876543258,Car,Maruti Suzuki Swift,White,Ahmedabad,Gujarat,2021-05-15,Yes,Active
+GJ23CF2276,Priya Sharma,8765432109,Car,Hyundai Creta,Silver,Rajkot,Gujarat,2022-01-20,Yes,Active
+GJ23C88142,Vikram Patel,7654321098,Motorcycle,Honda Activa,Black,Surat,Gujarat,2020-11-10,Yes,Active
+GJ23DE9012,Ankur Vyas,9876543259,Car,Tata Harrier,Grey,Ahmedabad,Gujarat,2022-06-08,Yes,Active
+GJ23FG3456,Foram Gandhi,9876543260,SUV,MG Astor,White,Ahmedabad,Gujarat,2023-02-25,Yes,Active
+GJ23HJ7890,Deepak Chauhan,9876543261,Car,Kia Seltos,Blue,Ahmedabad,Gujarat,2022-09-14,Yes,Active
+GJ23KL1234,Riddhi Thaker,9876543262,Car,Hyundai i20 N Line,Red,Ahmedabad,Gujarat,2023-07-30,Yes,Active
+GJ23MN5678,Vivek Acharya,9876543263,Car,Maruti Suzuki Grand Vitara,Silver,Ahmedabad,Gujarat,2023-04-18,Yes,Active
+GJ23PQ9012,Hema Suthar,9876543264,Motorcycle,Bajaj Chetak EV,White,Ahmedabad,Gujarat,2023-10-22,Yes,Active
+GJ27AB3456,Dhaval Prajapati,9876543265,Car,Toyota Urban Cruiser Hyryder,Grey,Ahmedabad,Gujarat,2023-05-12,Yes,Active
+GJ27CD7890,Kruti Mistry,9876543266,Car,Honda Elevate,White,Ahmedabad,Gujarat,2023-11-28,Yes,Active
+GJ27EF1234,Sagar Darji,9876543267,SUV,Hyundai Creta,Black,Ahmedabad,Gujarat,2022-03-15,Yes,Active
+GJ27GH5678,Aarti Solanki,9876543268,Car,Maruti Suzuki Jimny,Green,Ahmedabad,Gujarat,2023-08-05,Yes,Active
+GJ27JK9012,Nitin Parikh,9876543269,Car,Tata Curvv,Blue,Ahmedabad,Gujarat,2023-12-10,Yes,Active
+GJ07CH5245,Vansh Lunagariya,9876543270,Car,Maruti Suzuki Swift Dzire,White,Ahmedabad,Gujarat,2022-08-15,Yes,Active
+GJ07LH5245,Harsh Patel,9876543271,Car,Hyundai Grand i10 Nios,Silver,Ahmedabad,Gujarat,2021-11-20,Yes,Active
+GJ07NC5245,Drashti Shah,9876543272,Motorcycle,Honda Activa 125,Grey,Ahmedabad,Gujarat,2023-03-10,Yes,Active
+GJ23CE0474,Mitesh Raval,9876543273,Car,Tata Nexon,Blue,Ahmedabad,Gujarat,2022-06-28,Yes,Active
+GJ23CE0074,Pinkal Bhavsar,9876543274,Car,Kia Sonet,Red,Ahmedabad,Gujarat,2023-01-05,No,Active
+GJ06H5245,Jaymin Trivedi,9876543275,SUV,Mahindra XUV300,Black,Vadodara,Gujarat,2022-09-18,Yes,Active
+GJ07AB5245,Riddhi Jani,9876543276,Car,Toyota Glanza,White,Ahmedabad,Gujarat,2023-07-12,Yes,Active
+GJ07CD5245,Vaibhav Modi,9876543277,Motorcycle,Bajaj Pulsar 150,Red,Ahmedabad,Gujarat,2021-02-25,Yes,Active
+GJ07EF5245,Sonal Thakkar,9876543278,Car,Hyundai Creta,Silver,Ahmedabad,Gujarat,2022-12-08,Yes,Active
